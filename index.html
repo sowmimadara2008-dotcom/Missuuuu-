@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Birthday Surprise, En Kanthamani! ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #ffe5ec, #ffb3c6);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+        /* Soft Luxury Premium Card */
+        .container {
+            width: 90%;
+            max-width: 420px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 30px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(228, 44, 105, 0.2);
+            text-align: center;
+            position: relative;
+            min-height: 520px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #ffffff;
+            z-index: 10;
+        }
+        .page {
+            display: none;
+            width: 100%;
+        }
+        .page.active {
+            display: block;
+            animation: smoothPop 0.5s ease-in-out;
+        }
+        @keyframes smoothPop {
+            0% { opacity: 0; transform: scale(0.96); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        h2 { 
+            color: #ff477e; 
+            margin-bottom: 20px; 
+            font-size: 24px;
+            font-weight: 700;
+        }
+        p { 
+            color: #4a4a4a; 
+            line-height: 1.6; 
+            font-size: 16px; 
+            margin-bottom: 15px;
+        }
+        /* Aesthetic Quote Boxes */
+        .quote-box { 
+            background: #fff5f7; 
+            padding: 20px; 
+            border-radius: 16px; 
+            margin: 15px 0; 
+            border-left: 4px solid #ff477e;
+        }
+        .quote-ta { font-size: 16px; color: #ff477e; font-weight: 600; margin-bottom: 10px; line-height: 1.5; }
+        .quote-en { font-size: 14px; color: #6c757d; font-style: italic; border-top: 1px dashed rgba(255,71,126,0.2); padding-top: 8px; }
+        
+        .btn {
+            background: linear-gradient(135deg, #ff477e, #ff7096); 
+            color: white; 
+            border: none; 
+            padding: 13px 35px; 
+            font-size: 15px; 
+            font-weight: bold; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            transition: 0.3s ease; 
+            margin-top: 15px; 
+            box-shadow: 0 5px 15px rgba(255, 71, 126, 0.3);
+        }
+        .btn:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 71, 126, 0.5);
+        }
+        
+        .gif-container { 
+            width: 100%; 
+            height: 180px; 
+            margin: 15px 0; 
+            overflow: hidden; 
+            border-radius: 16px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .gif-container img { width: 100%; height: 100%; object-fit: cover; }
+        
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            color: rgba(255, 71, 126, 0.35);
+            font-size: 20px;
+            animation: floatUp 4s linear infinite;
+            bottom: -20px;
+            z-index: 1;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+        
+        .music-btn { 
+            position: absolute; 
+            top: 20px; 
+            right: 20px; 
+            background: #ffffff; 
+            border: none; 
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 18px; 
+            cursor: pointer; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            z-index: 100;
+        }
+        .countdown { 
+            font-size: 24px; 
+            font-weight: 700; 
+            color: #ff477e; 
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div id="heart-yard"></div>
+
+<audio id="bgm" loop preload="auto">
+    <source src="bgm.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<div class="container">
+
+    <!-- PAGE 1: Welcome -->
+    <div class="page active" id="p1">
+        <h2>Hey En Kanthamani... 👀</h2>
+        <p>Iniki enna day-nu solla varala, iniki la irundhu un bday countdown-ah namma celebrate panna vandhirken!</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Volume-ah full-ah vacha single file loop idhu... Un mela naan vachrukara unmaiyana love idhu!"</div>
+            <div class="quote-en">"Put on your earphones, let the background beat sync with your heart."</div>
+        </div>
+        <button class="btn" onclick="startSurprise()">Open Surprise 🎁</button>
+    </div>
+
+    <!-- PAGE 2: Missing Each Other -->
+    <div class="page" id="p2">
+        <h2>I Miss You So Much 😭</h2>
+        <p>Nee anga hostel-la enna miss panra... Naan inga room-la unna overload-ah miss panren di. Intha dhooram nammalla physically பிரிச்சு வச்சிருந்தாலும், heart-லா எப்பவும் ஒன்னா தான் வச்சிருக்கு.</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Intha phone screen-ah thottu paakura dhoorathula nee illaye nu iruku... But en heart beat-ku ulla dhaan nee iruka."</div>
+            <div class="quote-en">"Every kilometer between us is just a reminder of how much I need you right next to me."</div>
+        </div>
+        <button class="btn" onclick="nextPage(3)">Next Page 👉</button>
+    </div>
+
+    <!-- PAGE 3: Deep Love & GIF 1 -->
+    <div class="page" id="p3">
+        <h2>My Whole World ✨</h2>
+        <div class="gif-container">
+            <img src="gif1.gif" alt="Cute Missing You">
+        </div>
+        <div class="quote-box">
+            <div class="quote-ta">"En ulagame un munnadi dhaan vandhu mudiyuthu. Nee en pakkathula irundha mattum dhaan enaku absolute peace kedaikum."</div>
+            <div class="quote-en">"You are my home, my comfort zone, and my favorite person forever."</div>
+        </div>
+        <button class="btn" onclick="nextPage(4)">Next-u Poovom ❤️</button>
+    </div>
+
+    <!-- PAGE 4: Premium Dialogue -->
+    <div class="page" id="p4">
+        <h2>Nee Dhaan En Ellaame 😍</h2>
+        <p>Yei, intha ulagathula evlo azhagu irundhalum, un sirippu munnadi edhuvum dummy dhaan di. Hostel routine-க்கு நடுவுல நீ டயர்ட் ஆகும்போது, இந்த வெப்சைட் உன்னை சிரிக்க வைக்கணும்னு தான் பண்ணேன்.</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Nee en pakkathula irukumpo thonra antha sandhosham... intha prapanchathula vera engeyum kedaikathu di pondatti!"</div>
+            <div class="quote-en">"In a room full of art, I'd still stare at you. You are my beautiful reality."</div>
+        </div>
+        <button class="btn" onclick="nextPage(5)">Advance Wish-க்கு வா! 🥰</button>
+    </div>
+
+    <!-- PAGE 5: The Grand Advance Wish & GIF 2 -->
+    <div class="page" id="p5">
+        <h2>Advance Happy Birthday Di!! 🥳🎂</h2>
+        <div class="gif-container">
+            <img src="gif2.gif" alt="Birthday Celebration">
+        </div>
+        <p>Innum exact-ah 3 days dhaan iruku un bday-ku! July 13 varறதுக்குள்ள நானே உனக்கு ஃபர்ஸ்ட் அட்வான்ஸா விஷ் பண்ணனும்னு தான் இந்த அட்வான்ஸ் அட்டகாசம்!</p>
+        <div class="countdown" id="timer">Calculating...</div>
+        <button class="btn" onclick="nextPage(6)">My Final Promise 💍</button>
+    </div>
+
+    <!-- PAGE 6: Lifetime Promise -->
+    <div class="page" id="p6">
+        <h2>I Promise You My Love 💍</h2>
+        <p>Intha birthday-ku naan un pakkathula illa nu feel பண்ணாத, en nenaipu full-ah எப்பவும் உன் கூட தான் இருக்கும். சீக்கிரமே உன்னை நேர்ல வந்து பார்க்க போறேன்!</p>
+        <div class="quote-box">
+            <div class="quote-ta">"Happy Advance Birthday En Thangakatti! July 13 unaku vera level-la spl-ah maathuren. I love you so much deey!"</div>
+            <div class="quote-en">"No matter where life takes us, my heart will always trace back to you. Always yours."</div>
+        </div>
+        <p style="font-size: 12px; color: #888; margin-top: 15px; font-weight: bold;">Created with pure love by un Purushan ❤️</p>
+    </div>
+
+</div>
+
+<script>
+    const bgm = document.getElementById('bgm');
+
+    function startSurprise() {
+        bgm.play().catch(error => console.log("Audio waiting for touch."));
+        nextPage(2);
+    }
+
+    function toggleMusic() {
+        if (bgm.paused) { bgm.play(); } else { bgm.pause(); }
+    }
+
+    function nextPage(pageNumber) {
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(page => page.classList.remove('active'));
+        document.getElementById('p' + pageNumber).classList.add('active');
+    }
+
+    // Strictly set for July 13
+    const targetDate = new Date("July 13, 2026 00:00:00").getTime();
+
+    setInterval(function() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        const timerElement = document.getElementById("timer");
+        if(timerElement) {
+            if (distance < 0) {
+                timerElement.innerHTML = "HAPPY BIRTHDAY DI!!! 💖";
+            } else {
+                timerElement.innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s";
+            }
+        }
+    }, 1000);
+
+    // Floating Hearts
+    function createHeart() {
+        const yard = document.getElementById('heart-yard');
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.innerHTML = '❤️';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = Math.random() * 2 + 3 + 's';
+        heart.style.fontSize = Math.random() * 10 + 15 + 'px';
+        yard.appendChild(heart);
+        setTimeout(() => { heart.remove(); }, 5000);
+    }
+    setInterval(createHeart, 400);
+</script>
+</body>
+</html>
